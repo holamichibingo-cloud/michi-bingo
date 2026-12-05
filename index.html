@@ -1,5 +1,51 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Michi Bingo</title><link rel="stylesheet" href="./styles.css"></head><body>
-<header><img src="./assets/logo-michi-bingo.jpg" alt="Michi Bingo"><b>Michi Bingo</b><span>Pequeños michis, grandes momentos 🐾</span></header>
-<main><section class="hero"><div><small>¡Bienvenidos al mundo michi!</small><h1>La diversión tiene <em>bigotes.</em></h1><p>Un juego para reunirnos, reírnos y crear recuerdos bonitos.</p><a href="#carton">Crear mi cartón</a></div><img class="heroimg" src="./assets/logo-michi-bingo.jpg" alt="Logo de Michi Bingo"></section>
-<section id="carton"><small>PRIMERA PRUEBA INTERACTIVA</small><h2>Tu cartón michi</h2><p>24 personajes diferentes y una casilla central libre.</p><label>Nombre del jugador <input id="player" placeholder="¿Cómo te llamas?"></label> <button id="generate" disabled>Generar mi cartón</button><p id="status">Cargando personajes…</p><div id="board"></div><p class="note">Demo inicial: el cartón se genera en este navegador. Todavía no se comparte ni sincroniza con otros jugadores.</p></section>
-<section><small>NUESTRA PANDILLA</small><h2>Los 36 michis</h2><p id="catalog-status">Cargando…</p><div id="catalog"></div></section></main><script src="./app.js"></script></body></html>
+
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Michi Bingo</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<header>
+  <img src="./assets/logo-michi-bingo.jpg" alt="Michi Bingo">
+  <b>Michi Bingo</b>
+  <span>Pequeños michis, grandes momentos 🐾</span>
+</header>
+
+<main>
+<section class="hero">
+  <div>
+    <small>¡Bienvenidos al mundo michi!</small>
+    <h1>La diversión tiene <em>bigotes.</em></h1>
+    <p>Un juego para reunirnos, reírnos y crear recuerdos bonitos.</p>
+    <a href="#carton">Crear mi cartón</a>
+  </div>
+  <img class="heroimg" src="./assets/logo-michi-bingo.jpg" alt="Logo de Michi Bingo">
+</section>
+
+<section id="carton">
+  <small>PRIMERA PRUEBA INTERACTIVA</small>
+  <h2>Tu cartón michi</h2>
+  <p>24 personajes diferentes y una casilla central libre.</p>
+  <label>Nombre del jugador
+    <input id="player" placeholder="¿Cómo te llamas?">
+  </label>
+  <button id="generate" disabled>Generar mi cartón</button>
+  <p id="status">Cargando personajes…</p>
+  <div id="board"></div>
+  <p class="note">Demo inicial: el cartón se genera en este navegador. Todavía no se comparte ni sincroniza con otros jugadores.</p>
+</section>
+
+<section>
+  <small>NUESTRA PANDILLA</small>
+  <h2>Los 36 michis</h2>
+  <p id="catalog-status">Cargando…</p>
+  <div id="catalog"></div>
+</section>
+</main>
+
+<script src="./app.js"></script>
+</body>
+</html>
