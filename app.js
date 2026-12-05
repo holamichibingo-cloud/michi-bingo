@@ -1,4 +1,4 @@
-
+co
 const URL = "https://vldfoxloergymbceqbjg.supabase.co";
 const KEY = "sb_publishable_uFo4sc3YoAMA5ZphXhotDQ_TzkfLLqW";
 const IMG = `${URL}/storage/v1/object/public/michi-personajes/`;
@@ -96,10 +96,10 @@ document.querySelector("#generate").addEventListener("click", () => {
       img.src = IMG + encodeURIComponent(cat.image_path);
       img.alt = cat.name;
 
-      const name = document.createElement("span");
-      name.textContent = cat.name;
+      cell.append(img);
+      cell.append(img);
 
-      cell.append(img, name);
+      cell.append(img);
 
       cell.addEventListener("click", () => {
         cell.classList.toggle("marked");
