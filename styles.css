@@ -130,13 +130,13 @@ input {
   font-weight: 900;
   cursor: pointer;
 }
-
 .cell img {
-  width: 65px;
-  height: 65px;
+  width: 100%;
+  height: 76px;
   object-fit: contain;
+  object-position: center;
+  display: block;
 }
-
 .cell.free {
   background: #ffe5dc;
   color: #b43d32;
@@ -191,9 +191,10 @@ input {
     font-size: .57rem;
   }
   .cell img {
-    width: 42px;
-    height: 42px;
-  }
+  width: 100%;
+  height: 52px;
+  object-fit: contain;
+}
   .bingo { gap: 3px; }
   header span { display: none; }
 }
