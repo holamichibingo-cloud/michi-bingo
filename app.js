@@ -29,20 +29,17 @@ async function load() {
     catalog.replaceChildren();
 
     cats.forEach(cat => {
-      const item = document.createElement("div");
-      item.className = "cat";
+  const item = document.createElement("div");
+  item.className = "cat";
 
-      const img = document.createElement("img");
-      img.src = IMG + encodeURIComponent(cat.image_path);
-      img.alt = cat.name;
+  const img = document.createElement("img");
+  img.src = IMG + encodeURIComponent(cat.image_path);
+  img.alt = cat.name;
 
-      const name = document.createElement("div");
-      name.textContent = cat.name;
-
-      item.append(img, name);
-      catalog.append(item);
-    });
-
+  item.append(img);
+  catalog.append(item);
+});
+   
     document.querySelector("#catalog-status").textContent =
       `${cats.length} personajes disponibles`;
 
